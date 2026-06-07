@@ -1,0 +1,40 @@
+name: controlfinanciero
+description: App de control financiero personal con ingresos, gastos y metas.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI básica
+  cupertino_icons: ^1.0.8
+
+  # BASE DE DATOS (SQLite)
+  sqflite: ^2.3.0
+  path: ^1.9.0
+
+  # FORMATO DE FECHAS
+  intl: ^0.19.0
+
+  # GRÁFICAS
+  fl_chart: ^0.68.0
+
+  # PDF (opcional para reportes)
+  pdf: ^3.11.0
+  printing: ^5.13.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  
