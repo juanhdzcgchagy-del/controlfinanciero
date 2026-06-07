@@ -5,5 +5,5 @@ build/
 .packages
 .pub-cache/
 .pub/
-ios/Pods/
 android/.gradle/
+ios/Pods/
